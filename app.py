@@ -3,8 +3,9 @@ import streamlit as st
 import pickle
 import pandas as pd
 import requests
+import os
 
-API_KEY = "3db5b8982dfb220547d0fdfd242287df"
+API_KEY = os.environ.get("32194e43a29f362bcda124053d625f21")
 
 
 
